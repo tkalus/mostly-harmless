@@ -1,5 +1,3 @@
-// Copyright (c) 2026 T Kalus.
-
 package httpunix_test
 
 import (

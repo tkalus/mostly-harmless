@@ -1,6 +1,3 @@
-// Copyright (c) 2019, 2020 Tamás Gulácsi.
-// Copyright (c) 2026 T Kalus.
-
 package httpunix
 
 import (

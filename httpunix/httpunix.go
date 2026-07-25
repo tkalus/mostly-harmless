@@ -1,7 +1,3 @@
-// Copyright (c) 2013-2015 Tommi Virtanen.
-// Copyright (c) 2019 Tamás Gulácsi.
-// Copyright (c) 2026 T Kalus.
-//
 // Package httpunix provides client and server helpers for HTTP over Unix
 // domain sockets.
 //
